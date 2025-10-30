@@ -24,5 +24,4 @@ myresult = miCursor.fetchall()
 for x in myresult:
     print(x)
                                  
-                                 
-                                 
+                            
